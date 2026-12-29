@@ -1,0 +1,51 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --hackex-bg: #111318;
+  --hackex-panel: #191d24;
+  --hackex-green: #53e08b;
+  --hackex-hover: #3dcc76;
+  --hackex-text: #f5f7f6;
+  --hackex-muted: #a0a4ad;
+  --hackex-border: rgba(255, 255, 255, 0.1);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-main), sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background: var(--hackex-bg);
+    color: var(--hackex-text);
+    font-family: var(--font-main), sans-serif;
+  }
+}
+
+
+@keyframes hackex-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: hackex-marquee 30s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
