@@ -6,6 +6,7 @@ import WhoItsFor from "./components/home/WhoItsFor";
 import Pricing from "./components/home/Pricing";
 import FinalCTA from "./components/home/FinalCTA";
 import Footer from "./components/home/Footer";
+import FAQ from "./components/home/FAQ";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
       <WhoItsFor />
       <Pricing />
       <Marquee />
+      <FAQ />
       <FinalCTA />
       <Footer />
     </div>

@@ -38,7 +38,7 @@ const audiences = [
 
 export default function WhoItsFor() {
   return (
-    <section className="overflow-hidden bg-hackex-bg px-5 py-20 sm:py-28">
+    <section id="who-its-for" className="overflow-hidden bg-hackex-bg px-5 py-20 sm:py-28">
       <div className="mx-auto max-w-[1200px]">
 
         {/* Heading */}

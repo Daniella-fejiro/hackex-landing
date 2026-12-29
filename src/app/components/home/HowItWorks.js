@@ -68,7 +68,7 @@ const journeys = [
 
 export default function HowItWorks() {
   return (
-    <section className="overflow-hidden bg-hackex-bg px-5 py-20 sm:py-28">
+    <section id="how-it-works" className="overflow-hidden bg-hackex-bg px-5 py-20 sm:py-28">
       <div className="mx-auto max-w-[1200px]">
 
         {/* Section heading */}

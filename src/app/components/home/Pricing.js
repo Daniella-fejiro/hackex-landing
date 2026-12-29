@@ -70,7 +70,7 @@ const plans = [
 
 export default function Pricing() {
   return (
-    <section className="overflow-hidden bg-hackex-bg px-5 py-20 sm:py-28">
+    <section id="pricing" className="overflow-hidden bg-hackex-bg px-5 py-20 sm:py-28">
       <div className="mx-auto max-w-[1200px]">
 
         <motion.div
