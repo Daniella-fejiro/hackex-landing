@@ -7,6 +7,7 @@ import Pricing from "./components/home/Pricing";
 import FinalCTA from "./components/home/FinalCTA";
 import Footer from "./components/home/Footer";
 import FAQ from "./components/home/FAQ";
+import DesktopApp from "./components/home/DesktopApp";
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
       <HowItWorks />
       <Marquee />
       <WhoItsFor />
+      <DesktopApp />
       <Pricing />
       <Marquee />
       <FAQ />

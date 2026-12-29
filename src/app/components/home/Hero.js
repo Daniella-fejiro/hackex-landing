@@ -28,20 +28,27 @@ export default function Hero() {
             websites, applications and servers from security risks.
           </p>
 
-          <div className="mt-9 flex flex-wrap items-center gap-5">
-            <motion.a
-              href="https://hackex.dev/check"
-              whileHover={{ scale: 1.04 }}
-              whileTap={{ scale: 0.97 }}
-              className="rounded-lg bg-hackex-green px-7 py-3.5 font-semibold text-hackex-bg transition hover:bg-hackex-hover"
-            >
-              Check a Link →
-            </motion.a>
+            <div className="mt-9 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:items-center sm:gap-4">
+                {/* Primary CTA */}
+                <motion.a
+                    href="https://hackex.dev/check"
+                    whileHover={{ scale: 1.03 }}
+                    whileTap={{ scale: 0.97 }}
+                    className="inline-flex w-full items-center justify-center rounded-lg bg-hackex-green px-7 py-3.5 text-center font-semibold text-hackex-bg transition hover:bg-hackex-hover sm:w-auto"
+                >
+                    Check a Link <span className="ml-2">→</span>
+                </motion.a>
 
-            <span className="text-sm text-hackex-muted">
-              Quick security checks. Less guesswork.
-            </span>
-          </div>
+                {/* Secondary CTA */}
+                <motion.a
+                    href="https://hackex.dev/#"
+                    whileHover={{ scale: 1.03 }}
+                    whileTap={{ scale: 0.97 }}
+                    className="inline-flex w-full items-center justify-center rounded-lg border border-hackex-border bg-transparent px-7 py-3.5 text-center font-semibold text-white transition hover:border-hackex-green hover:bg-hackex-green/10 sm:w-auto"
+                >
+                    Run a Free Scan for your Application
+                </motion.a>
+            </div>
         </motion.div>
 
         <motion.div
