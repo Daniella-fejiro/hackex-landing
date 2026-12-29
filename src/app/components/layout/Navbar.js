@@ -10,6 +10,7 @@ const links = [
   { label: "Product", href: "#product" },
   { label: "How It Works", href: "#how-it-works" },
   { label: "For Businesses", href: "#who-its-for" },
+  { label: "Desktop App", hreef: "#desktop-app"},
   { label: "Pricing", href: "#pricing" },
   { label: "FAQ", href: "#faq" },
 ];
